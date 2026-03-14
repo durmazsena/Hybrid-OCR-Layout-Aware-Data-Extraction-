@@ -1,4 +1,4 @@
-# Hybrid OCR & Layout-Aware 데이터 Extraction (LLM Tabanlı Belge Analiz Hattı)
+# Hybrid OCR & Layout-Aware Data Extraction (LLM Tabanlı Belge Analiz Hattı)
 
 Bu proje, karmaşık belge yapılarını (fatura, rapor, makbuz vb.) analiz eden ve bu belgelerden yapılandırılmış JSON verisi çıkaran hibrit bir OCR-LLM (Optical Character Recognition - Large Language Model) iş akışıdır. 
 
@@ -50,10 +50,6 @@ GOOGLE_APPLICATION_CREDENTIALS_PATH=credentials.json
 python ocr3.py
 ```
 
-## 🔐 Güvenlik Notu
-Bu proje GitHub'a pushlanmaya uygun şekilde optimize edilmiştir:
-- Hassas bilgiler (API Key, ID'ler) `.env` üzerinden yönetilir.
-- `.gitignore` dosyası ile servis anahtarları ve sanal ortam dosyaları dışarıda tutulur.
 
 ---
-*Geliştiren: Bahri OCR Project Team*
+*Geliştiren: Sena Durmaz*
